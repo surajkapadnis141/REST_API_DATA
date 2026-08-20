@@ -1,0 +1,902 @@
+[
+  {
+    "DEALER_ID": "D1001",
+    "DEALER_NAME": "Hyderabad Motors",
+    "CITY": "Hyderabad",
+    "STATE": "Telangana",
+    "DEALER_RATING": 3.5,
+    "API_UPDATED_AT": "2026-05-24 19:44:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1002",
+    "DEALER_NAME": "Delhi Auto",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-05-15 17:45:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1003",
+    "DEALER_NAME": "Bengaluru Automobiles",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.2,
+    "API_UPDATED_AT": "2026-01-30 13:29:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1004",
+    "DEALER_NAME": "Indore Motors",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 4.8,
+    "API_UPDATED_AT": "2026-01-30 04:59:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1005",
+    "DEALER_NAME": "Bengaluru Automobiles",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 3.2,
+    "API_UPDATED_AT": "2026-03-31 09:44:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1006",
+    "DEALER_NAME": "Delhi Auto",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.9,
+    "API_UPDATED_AT": "2026-04-24 19:33:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1007",
+    "DEALER_NAME": "Ahmedabad Automobiles",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-03-29 05:45:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1008",
+    "DEALER_NAME": "Mumbai Wheels",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.7,
+    "API_UPDATED_AT": "2026-01-31 07:08:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1009",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-02-06 22:14:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1010",
+    "DEALER_NAME": "Mumbai Auto",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-02-23 04:05:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1011",
+    "DEALER_NAME": "Mumbai Motors",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.0,
+    "API_UPDATED_AT": "2026-01-29 02:01:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1012",
+    "DEALER_NAME": "Nashik Auto",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-04-21 01:12:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1013",
+    "DEALER_NAME": "Pune Auto",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.4,
+    "API_UPDATED_AT": "2026-06-18 16:37:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1014",
+    "DEALER_NAME": "Ahmedabad Wheels",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 3.3,
+    "API_UPDATED_AT": "2026-01-31 08:02:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1015",
+    "DEALER_NAME": "Pune Wheels",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.3,
+    "API_UPDATED_AT": "2026-06-20 00:48:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1016",
+    "DEALER_NAME": "Ahmedabad Motors",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 3.4,
+    "API_UPDATED_AT": "2026-02-01 19:13:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1017",
+    "DEALER_NAME": "Pune Automobiles",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-02-21 05:42:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1018",
+    "DEALER_NAME": "Pune Automobiles",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-01-24 04:54:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1019",
+    "DEALER_NAME": "Nashik Auto",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.5,
+    "API_UPDATED_AT": "2026-03-13 18:22:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1020",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-05-09 23:39:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1021",
+    "DEALER_NAME": "Ahmedabad Auto",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 3.6,
+    "API_UPDATED_AT": "2026-05-26 02:06:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1022",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-01-04 16:13:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1023",
+    "DEALER_NAME": "Bengaluru Wheels",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.5,
+    "API_UPDATED_AT": "2026-03-14 05:57:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1024",
+    "DEALER_NAME": "Hyderabad Wheels",
+    "CITY": "Hyderabad",
+    "STATE": "Telangana",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-01-02 23:06:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1025",
+    "DEALER_NAME": "Chennai Motors",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 4.9,
+    "API_UPDATED_AT": "2026-05-10 22:30:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1026",
+    "DEALER_NAME": "Nashik Automobiles",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.9,
+    "API_UPDATED_AT": "2026-05-31 05:28:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1027",
+    "DEALER_NAME": "Nagpur Auto",
+    "CITY": "Nagpur",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.4,
+    "API_UPDATED_AT": "2026-01-28 05:53:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1028",
+    "DEALER_NAME": "Delhi Auto",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-04-08 13:13:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1029",
+    "DEALER_NAME": "Mumbai Motors",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-04-15 03:48:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1030",
+    "DEALER_NAME": "Hyderabad Wheels",
+    "CITY": "Hyderabad",
+    "STATE": "Telangana",
+    "DEALER_RATING": 5.0,
+    "API_UPDATED_AT": "2026-02-01 14:07:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1031",
+    "DEALER_NAME": "Chennai Automobiles",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-05-07 11:45:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1032",
+    "DEALER_NAME": "Mumbai Auto",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.7,
+    "API_UPDATED_AT": "2026-01-11 02:20:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1033",
+    "DEALER_NAME": "Mumbai Wheels",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-04-09 09:29:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1034",
+    "DEALER_NAME": "Nashik Auto",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-03-21 21:53:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1035",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.0,
+    "API_UPDATED_AT": "2026-05-22 13:18:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1036",
+    "DEALER_NAME": "Bengaluru Auto",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 5.0,
+    "API_UPDATED_AT": "2026-04-20 06:54:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1037",
+    "DEALER_NAME": "Nagpur Wheels",
+    "CITY": "Nagpur",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.3,
+    "API_UPDATED_AT": "2026-05-02 21:23:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1038",
+    "DEALER_NAME": "Indore Wheels",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 3.5,
+    "API_UPDATED_AT": "2026-06-22 15:43:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1039",
+    "DEALER_NAME": "Delhi Motors",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.4,
+    "API_UPDATED_AT": "2026-04-23 16:42:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1040",
+    "DEALER_NAME": "Bengaluru Wheels",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.4,
+    "API_UPDATED_AT": "2026-01-31 04:25:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1041",
+    "DEALER_NAME": "Pune Auto",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.9,
+    "API_UPDATED_AT": "2026-06-01 03:47:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1042",
+    "DEALER_NAME": "Indore Automobiles",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 4.9,
+    "API_UPDATED_AT": "2026-02-13 02:23:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1043",
+    "DEALER_NAME": "Nagpur Motors",
+    "CITY": "Nagpur",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 5.0,
+    "API_UPDATED_AT": "2026-03-28 06:38:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1044",
+    "DEALER_NAME": "Chennai Wheels",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-04-14 03:14:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1045",
+    "DEALER_NAME": "Bengaluru Wheels",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-05-08 08:48:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1046",
+    "DEALER_NAME": "Hyderabad Motors",
+    "CITY": "Hyderabad",
+    "STATE": "Telangana",
+    "DEALER_RATING": 4.5,
+    "API_UPDATED_AT": "2026-05-29 18:17:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1047",
+    "DEALER_NAME": "Ahmedabad Motors",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-06-14 12:22:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1048",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-06-04 12:31:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1049",
+    "DEALER_NAME": "Delhi Wheels",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-02-07 14:06:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1050",
+    "DEALER_NAME": "Pune Motors",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.4,
+    "API_UPDATED_AT": "2026-05-06 15:14:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1051",
+    "DEALER_NAME": "Nashik Motors",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-02-04 00:06:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1052",
+    "DEALER_NAME": "Mumbai Auto",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.5,
+    "API_UPDATED_AT": "2026-01-18 15:43:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1053",
+    "DEALER_NAME": "Indore Auto",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 3.2,
+    "API_UPDATED_AT": "2026-02-15 12:38:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1054",
+    "DEALER_NAME": "Indore Automobiles",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 4.4,
+    "API_UPDATED_AT": "2026-02-09 09:39:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1055",
+    "DEALER_NAME": "Nashik Motors",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-01-20 21:48:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1056",
+    "DEALER_NAME": "Ahmedabad Automobiles",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-05-07 14:12:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1057",
+    "DEALER_NAME": "Nashik Auto",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.7,
+    "API_UPDATED_AT": "2026-05-08 15:32:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1058",
+    "DEALER_NAME": "Nashik Wheels",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.7,
+    "API_UPDATED_AT": "2026-03-29 17:34:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1059",
+    "DEALER_NAME": "Delhi Wheels",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.2,
+    "API_UPDATED_AT": "2026-01-09 13:56:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1060",
+    "DEALER_NAME": "Nashik Motors",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.8,
+    "API_UPDATED_AT": "2026-04-09 14:20:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1061",
+    "DEALER_NAME": "Mumbai Automobiles",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-04-24 14:02:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1062",
+    "DEALER_NAME": "Indore Automobiles",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 3.3,
+    "API_UPDATED_AT": "2026-05-23 21:55:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1063",
+    "DEALER_NAME": "Nashik Automobiles",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-06-30 05:31:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1064",
+    "DEALER_NAME": "Chennai Wheels",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 4.0,
+    "API_UPDATED_AT": "2026-03-21 22:24:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1065",
+    "DEALER_NAME": "Ahmedabad Auto",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-01-29 18:43:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1066",
+    "DEALER_NAME": "Bengaluru Motors",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-05-22 21:34:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1067",
+    "DEALER_NAME": "Nashik Automobiles",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.2,
+    "API_UPDATED_AT": "2026-05-02 17:54:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1068",
+    "DEALER_NAME": "Nashik Wheels",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.5,
+    "API_UPDATED_AT": "2026-01-15 12:16:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1069",
+    "DEALER_NAME": "Pune Motors",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-04-07 19:43:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1070",
+    "DEALER_NAME": "Ahmedabad Automobiles",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-03-14 10:03:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1071",
+    "DEALER_NAME": "Pune Auto",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.3,
+    "API_UPDATED_AT": "2026-01-12 04:53:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1072",
+    "DEALER_NAME": "Ahmedabad Auto",
+    "CITY": "Ahmedabad",
+    "STATE": "Gujarat",
+    "DEALER_RATING": 3.9,
+    "API_UPDATED_AT": "2026-05-30 00:48:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1073",
+    "DEALER_NAME": "Hyderabad Automobiles",
+    "CITY": "Hyderabad",
+    "STATE": "Telangana",
+    "DEALER_RATING": 4.8,
+    "API_UPDATED_AT": "2026-03-29 12:06:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1074",
+    "DEALER_NAME": "Chennai Wheels",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 4.0,
+    "API_UPDATED_AT": "2026-04-02 13:22:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1075",
+    "DEALER_NAME": "Delhi Motors",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.3,
+    "API_UPDATED_AT": "2026-03-04 07:15:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1076",
+    "DEALER_NAME": "Mumbai Wheels",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.4,
+    "API_UPDATED_AT": "2026-06-01 02:58:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1077",
+    "DEALER_NAME": "Bengaluru Automobiles",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.4,
+    "API_UPDATED_AT": "2026-03-20 03:21:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1078",
+    "DEALER_NAME": "Nagpur Automobiles",
+    "CITY": "Nagpur",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.5,
+    "API_UPDATED_AT": "2026-05-18 10:02:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1079",
+    "DEALER_NAME": "Nashik Auto",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.0,
+    "API_UPDATED_AT": "2026-04-19 18:32:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1080",
+    "DEALER_NAME": "Bengaluru Auto",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.8,
+    "API_UPDATED_AT": "2026-03-10 00:44:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1081",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.0,
+    "API_UPDATED_AT": "2026-01-06 10:24:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1082",
+    "DEALER_NAME": "Mumbai Auto",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.2,
+    "API_UPDATED_AT": "2026-03-24 18:06:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1083",
+    "DEALER_NAME": "Mumbai Auto",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.7,
+    "API_UPDATED_AT": "2026-01-26 22:43:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1084",
+    "DEALER_NAME": "Chennai Auto",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 3.6,
+    "API_UPDATED_AT": "2026-05-08 16:51:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1085",
+    "DEALER_NAME": "Nashik Automobiles",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-03-28 05:39:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1086",
+    "DEALER_NAME": "Mumbai Wheels",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.7,
+    "API_UPDATED_AT": "2026-04-22 06:31:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1087",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-01-20 17:13:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1088",
+    "DEALER_NAME": "Chennai Auto",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 3.7,
+    "API_UPDATED_AT": "2026-01-13 09:36:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1089",
+    "DEALER_NAME": "Mumbai Motors",
+    "CITY": "Mumbai",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.9,
+    "API_UPDATED_AT": "2026-02-27 19:47:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1090",
+    "DEALER_NAME": "Nagpur Motors",
+    "CITY": "Nagpur",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.9,
+    "API_UPDATED_AT": "2026-05-29 03:37:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1091",
+    "DEALER_NAME": "Nashik Motors",
+    "CITY": "Nashik",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-01-18 18:51:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1092",
+    "DEALER_NAME": "Chennai Motors",
+    "CITY": "Chennai",
+    "STATE": "Tamil Nadu",
+    "DEALER_RATING": 4.2,
+    "API_UPDATED_AT": "2026-04-20 06:22:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1093",
+    "DEALER_NAME": "Indore Wheels",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-06-16 09:32:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1094",
+    "DEALER_NAME": "Bengaluru Motors",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.6,
+    "API_UPDATED_AT": "2026-04-21 21:34:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1095",
+    "DEALER_NAME": "Nagpur Motors",
+    "CITY": "Nagpur",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 3.8,
+    "API_UPDATED_AT": "2026-04-17 12:16:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1096",
+    "DEALER_NAME": "Bengaluru Wheels",
+    "CITY": "Bengaluru",
+    "STATE": "Karnataka",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-04-27 21:48:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1097",
+    "DEALER_NAME": "Pune Motors",
+    "CITY": "Pune",
+    "STATE": "Maharashtra",
+    "DEALER_RATING": 4.2,
+    "API_UPDATED_AT": "2026-01-05 20:45:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1098",
+    "DEALER_NAME": "Indore Wheels",
+    "CITY": "Indore",
+    "STATE": "Madhya Pradesh",
+    "DEALER_RATING": 4.1,
+    "API_UPDATED_AT": "2026-02-17 18:31:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1099",
+    "DEALER_NAME": "Delhi Automobiles",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 3.6,
+    "API_UPDATED_AT": "2026-04-30 08:59:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  },
+  {
+    "DEALER_ID": "D1100",
+    "DEALER_NAME": "Delhi Auto",
+    "CITY": "Delhi",
+    "STATE": "Delhi",
+    "DEALER_RATING": 4.3,
+    "API_UPDATED_AT": "2026-06-07 13:59:00",
+    "SOURCE_SYSTEM": "DEALER_API"
+  }
+]

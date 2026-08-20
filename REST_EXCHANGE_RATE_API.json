@@ -1,0 +1,802 @@
+[
+  {
+    "API_RECORD_ID": "FX0001",
+    "RATE_DATE": "2026-01-28",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.279896,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0002",
+    "RATE_DATE": "2026-05-24",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.844957,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0003",
+    "RATE_DATE": "2026-04-03",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 81.625908,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0004",
+    "RATE_DATE": "2026-05-08",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.766072,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0005",
+    "RATE_DATE": "2026-02-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 88.797883,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0006",
+    "RATE_DATE": "2026-03-04",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 81.86895,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0007",
+    "RATE_DATE": "2026-01-22",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.00444,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0008",
+    "RATE_DATE": "2026-06-20",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.660034,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0009",
+    "RATE_DATE": "2026-02-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.236354,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0010",
+    "RATE_DATE": "2026-05-13",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.740228,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0011",
+    "RATE_DATE": "2026-01-03",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.883822,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0012",
+    "RATE_DATE": "2026-03-22",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.052046,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0013",
+    "RATE_DATE": "2026-01-10",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.817118,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0014",
+    "RATE_DATE": "2026-06-11",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.480529,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0015",
+    "RATE_DATE": "2026-04-18",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.897212,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0016",
+    "RATE_DATE": "2026-03-22",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.542612,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0017",
+    "RATE_DATE": "2026-06-06",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.119123,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0018",
+    "RATE_DATE": "2026-05-20",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.261352,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0019",
+    "RATE_DATE": "2026-06-16",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.354562,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0020",
+    "RATE_DATE": "2026-05-18",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.713517,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0021",
+    "RATE_DATE": "2026-05-14",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.503479,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0022",
+    "RATE_DATE": "2026-03-21",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.371278,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0023",
+    "RATE_DATE": "2026-05-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.064008,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0024",
+    "RATE_DATE": "2026-04-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.096631,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0025",
+    "RATE_DATE": "2026-03-08",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 88.831326,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0026",
+    "RATE_DATE": "2026-02-01",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.190931,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0027",
+    "RATE_DATE": "2026-03-02",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.217306,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0028",
+    "RATE_DATE": "2026-06-20",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 106.262389,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0029",
+    "RATE_DATE": "2026-06-20",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.286647,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0030",
+    "RATE_DATE": "2026-04-07",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 106.689735,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0031",
+    "RATE_DATE": "2026-02-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.311388,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0032",
+    "RATE_DATE": "2026-04-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.391951,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0033",
+    "RATE_DATE": "2026-05-02",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.985313,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0034",
+    "RATE_DATE": "2026-05-31",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 88.734218,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0035",
+    "RATE_DATE": "2026-05-08",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.488059,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0036",
+    "RATE_DATE": "2026-04-17",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 91.489535,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0037",
+    "RATE_DATE": "2026-04-28",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.508496,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0038",
+    "RATE_DATE": "2026-06-27",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 81.888156,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0039",
+    "RATE_DATE": "2026-04-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 106.985985,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0040",
+    "RATE_DATE": "2026-01-31",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.265092,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0041",
+    "RATE_DATE": "2026-04-06",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.608758,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0042",
+    "RATE_DATE": "2026-02-06",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.414774,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0043",
+    "RATE_DATE": "2026-03-14",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.268873,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0044",
+    "RATE_DATE": "2026-05-21",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.146744,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0045",
+    "RATE_DATE": "2026-03-21",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.670301,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0046",
+    "RATE_DATE": "2026-06-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 91.200862,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0047",
+    "RATE_DATE": "2026-06-20",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 88.915567,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0048",
+    "RATE_DATE": "2026-06-20",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.300865,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0049",
+    "RATE_DATE": "2026-05-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.661705,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0050",
+    "RATE_DATE": "2026-06-15",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.511332,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0051",
+    "RATE_DATE": "2026-03-21",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.099216,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0052",
+    "RATE_DATE": "2026-06-08",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.183133,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0053",
+    "RATE_DATE": "2026-02-18",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.829171,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0054",
+    "RATE_DATE": "2026-05-17",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.074656,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0055",
+    "RATE_DATE": "2026-06-30",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.03923,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0056",
+    "RATE_DATE": "2026-06-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.338592,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0057",
+    "RATE_DATE": "2026-03-29",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.461293,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0058",
+    "RATE_DATE": "2026-04-08",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.744809,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0059",
+    "RATE_DATE": "2026-03-15",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.271533,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0060",
+    "RATE_DATE": "2026-04-15",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.266664,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0061",
+    "RATE_DATE": "2026-01-07",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.535826,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0062",
+    "RATE_DATE": "2026-04-16",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.639902,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0063",
+    "RATE_DATE": "2026-01-14",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.179033,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0064",
+    "RATE_DATE": "2026-05-11",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.756401,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0065",
+    "RATE_DATE": "2026-03-23",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.75717,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0066",
+    "RATE_DATE": "2026-06-12",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.721229,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0067",
+    "RATE_DATE": "2026-06-22",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.076639,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0068",
+    "RATE_DATE": "2026-03-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 81.804528,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0069",
+    "RATE_DATE": "2026-02-22",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.385111,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0070",
+    "RATE_DATE": "2026-03-04",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.848645,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0071",
+    "RATE_DATE": "2026-01-11",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.771257,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0072",
+    "RATE_DATE": "2026-06-17",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.893956,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0073",
+    "RATE_DATE": "2026-03-11",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 88.501629,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0074",
+    "RATE_DATE": "2026-06-11",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 91.018463,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0075",
+    "RATE_DATE": "2026-05-17",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.138262,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0076",
+    "RATE_DATE": "2026-02-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.189245,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0077",
+    "RATE_DATE": "2026-06-06",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.675221,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0078",
+    "RATE_DATE": "2026-06-12",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 90.90617,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0079",
+    "RATE_DATE": "2026-06-19",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 82.284082,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0080",
+    "RATE_DATE": "2026-03-26",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.839197,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0081",
+    "RATE_DATE": "2026-06-05",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 81.547624,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0082",
+    "RATE_DATE": "2026-05-23",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 91.204335,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0083",
+    "RATE_DATE": "2026-01-21",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.049861,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0084",
+    "RATE_DATE": "2026-06-21",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.861916,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0085",
+    "RATE_DATE": "2026-06-03",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 88.870247,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0086",
+    "RATE_DATE": "2026-01-03",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.071863,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0087",
+    "RATE_DATE": "2026-02-26",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 81.874292,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0088",
+    "RATE_DATE": "2026-04-02",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 106.722217,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0089",
+    "RATE_DATE": "2026-02-26",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 106.500946,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0090",
+    "RATE_DATE": "2026-05-07",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.981426,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0091",
+    "RATE_DATE": "2026-06-13",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.213523,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0092",
+    "RATE_DATE": "2026-02-13",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 91.109749,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0093",
+    "RATE_DATE": "2026-06-04",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 106.262828,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0094",
+    "RATE_DATE": "2026-02-02",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 83.195421,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0095",
+    "RATE_DATE": "2026-03-12",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 104.911861,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0096",
+    "RATE_DATE": "2026-06-23",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.967805,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0097",
+    "RATE_DATE": "2026-01-01",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "EUR",
+    "EXCHANGE_RATE": 89.258763,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0098",
+    "RATE_DATE": "2026-03-24",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "USD",
+    "EXCHANGE_RATE": 84.313671,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0099",
+    "RATE_DATE": "2026-05-13",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 105.096142,
+    "API_PROVIDER": "OpenExchangeRates"
+  },
+  {
+    "API_RECORD_ID": "FX0100",
+    "RATE_DATE": "2026-02-27",
+    "BASE_CURRENCY": "INR",
+    "TARGET_CURRENCY": "GBP",
+    "EXCHANGE_RATE": 107.036087,
+    "API_PROVIDER": "OpenExchangeRates"
+  }
+]

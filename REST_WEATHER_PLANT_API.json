@@ -1,0 +1,902 @@
+[
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-06-10",
+    "TEMPERATURE_C": 19.20,
+    "HUMIDITY_PCT": 46.04,
+    "RAINFALL_MM": 20.81,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-06-25",
+    "TEMPERATURE_C": 33.31,
+    "HUMIDITY_PCT": 81.43,
+    "RAINFALL_MM": 18.46,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-04-16",
+    "TEMPERATURE_C": 23.34,
+    "HUMIDITY_PCT": 50.79,
+    "RAINFALL_MM": 7.23,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-03-03",
+    "TEMPERATURE_C": 20.27,
+    "HUMIDITY_PCT": 45.56,
+    "RAINFALL_MM": 11.05,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-05-05",
+    "TEMPERATURE_C": 29.20,
+    "HUMIDITY_PCT": 58.99,
+    "RAINFALL_MM": 29.11,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-02-10",
+    "TEMPERATURE_C": 23.45,
+    "HUMIDITY_PCT": 36.60,
+    "RAINFALL_MM": 35.54,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-02-15",
+    "TEMPERATURE_C": 30.89,
+    "HUMIDITY_PCT": 37.32,
+    "RAINFALL_MM": 32.51,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-01-22",
+    "TEMPERATURE_C": 24.28,
+    "HUMIDITY_PCT": 51.39,
+    "RAINFALL_MM": 2.86,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-21",
+    "TEMPERATURE_C": 31.15,
+    "HUMIDITY_PCT": 39.97,
+    "RAINFALL_MM": 42.44,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-01-29",
+    "TEMPERATURE_C": 29.42,
+    "HUMIDITY_PCT": 62.51,
+    "RAINFALL_MM": 5.43,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-01-24",
+    "TEMPERATURE_C": 22.76,
+    "HUMIDITY_PCT": 41.73,
+    "RAINFALL_MM": 36.30,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-04-10",
+    "TEMPERATURE_C": 34.12,
+    "HUMIDITY_PCT": 75.92,
+    "RAINFALL_MM": 42.10,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-01-28",
+    "TEMPERATURE_C": 21.50,
+    "HUMIDITY_PCT": 88.35,
+    "RAINFALL_MM": 19.78,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-01-15",
+    "TEMPERATURE_C": 27.81,
+    "HUMIDITY_PCT": 55.61,
+    "RAINFALL_MM": 42.69,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-04-19",
+    "TEMPERATURE_C": 27.50,
+    "HUMIDITY_PCT": 48.55,
+    "RAINFALL_MM": 12.50,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-05-02",
+    "TEMPERATURE_C": 32.31,
+    "HUMIDITY_PCT": 80.18,
+    "RAINFALL_MM": 0.95,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-06-26",
+    "TEMPERATURE_C": 36.35,
+    "HUMIDITY_PCT": 71.94,
+    "RAINFALL_MM": 11.38,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-13",
+    "TEMPERATURE_C": 37.17,
+    "HUMIDITY_PCT": 54.96,
+    "RAINFALL_MM": 36.55,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-03-02",
+    "TEMPERATURE_C": 35.15,
+    "HUMIDITY_PCT": 56.37,
+    "RAINFALL_MM": 40.94,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-03-19",
+    "TEMPERATURE_C": 19.81,
+    "HUMIDITY_PCT": 80.25,
+    "RAINFALL_MM": 10.60,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-04-23",
+    "TEMPERATURE_C": 30.63,
+    "HUMIDITY_PCT": 83.37,
+    "RAINFALL_MM": 34.50,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-12",
+    "TEMPERATURE_C": 35.33,
+    "HUMIDITY_PCT": 80.28,
+    "RAINFALL_MM": 42.32,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-03-27",
+    "TEMPERATURE_C": 32.35,
+    "HUMIDITY_PCT": 83.22,
+    "RAINFALL_MM": 36.91,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-05-10",
+    "TEMPERATURE_C": 19.33,
+    "HUMIDITY_PCT": 58.15,
+    "RAINFALL_MM": 32.82,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-06-27",
+    "TEMPERATURE_C": 18.55,
+    "HUMIDITY_PCT": 37.87,
+    "RAINFALL_MM": 28.87,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-01-01",
+    "TEMPERATURE_C": 26.01,
+    "HUMIDITY_PCT": 69.56,
+    "RAINFALL_MM": 14.12,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-02-10",
+    "TEMPERATURE_C": 22.99,
+    "HUMIDITY_PCT": 74.25,
+    "RAINFALL_MM": 34.54,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-06-25",
+    "TEMPERATURE_C": 26.21,
+    "HUMIDITY_PCT": 86.67,
+    "RAINFALL_MM": 20.32,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-02-14",
+    "TEMPERATURE_C": 31.75,
+    "HUMIDITY_PCT": 80.47,
+    "RAINFALL_MM": 35.98,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-04-17",
+    "TEMPERATURE_C": 25.35,
+    "HUMIDITY_PCT": 56.64,
+    "RAINFALL_MM": 16.98,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-01-06",
+    "TEMPERATURE_C": 36.46,
+    "HUMIDITY_PCT": 70.59,
+    "RAINFALL_MM": 28.20,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-02-20",
+    "TEMPERATURE_C": 23.24,
+    "HUMIDITY_PCT": 81.85,
+    "RAINFALL_MM": 2.24,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-03-08",
+    "TEMPERATURE_C": 20.99,
+    "HUMIDITY_PCT": 87.69,
+    "RAINFALL_MM": 7.66,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-05-15",
+    "TEMPERATURE_C": 26.70,
+    "HUMIDITY_PCT": 85.60,
+    "RAINFALL_MM": 20.42,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-02-27",
+    "TEMPERATURE_C": 32.27,
+    "HUMIDITY_PCT": 45.48,
+    "RAINFALL_MM": 38.79,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-05-07",
+    "TEMPERATURE_C": 25.64,
+    "HUMIDITY_PCT": 58.72,
+    "RAINFALL_MM": 9.30,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-23",
+    "TEMPERATURE_C": 21.79,
+    "HUMIDITY_PCT": 44.92,
+    "RAINFALL_MM": 35.66,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-03-09",
+    "TEMPERATURE_C": 22.71,
+    "HUMIDITY_PCT": 59.80,
+    "RAINFALL_MM": 11.17,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-01-03",
+    "TEMPERATURE_C": 27.38,
+    "HUMIDITY_PCT": 82.93,
+    "RAINFALL_MM": 43.85,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-04-09",
+    "TEMPERATURE_C": 32.17,
+    "HUMIDITY_PCT": 75.49,
+    "RAINFALL_MM": 11.53,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-01-16",
+    "TEMPERATURE_C": 19.04,
+    "HUMIDITY_PCT": 86.21,
+    "RAINFALL_MM": 21.19,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-06-21",
+    "TEMPERATURE_C": 37.34,
+    "HUMIDITY_PCT": 67.90,
+    "RAINFALL_MM": 33.67,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-06",
+    "TEMPERATURE_C": 28.09,
+    "HUMIDITY_PCT": 55.95,
+    "RAINFALL_MM": 43.99,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-05-24",
+    "TEMPERATURE_C": 18.82,
+    "HUMIDITY_PCT": 44.87,
+    "RAINFALL_MM": 7.64,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-04-30",
+    "TEMPERATURE_C": 20.64,
+    "HUMIDITY_PCT": 52.45,
+    "RAINFALL_MM": 23.87,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-01-30",
+    "TEMPERATURE_C": 24.27,
+    "HUMIDITY_PCT": 88.82,
+    "RAINFALL_MM": 22.46,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-04-21",
+    "TEMPERATURE_C": 23.66,
+    "HUMIDITY_PCT": 83.23,
+    "RAINFALL_MM": 27.58,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-03-22",
+    "TEMPERATURE_C": 26.72,
+    "HUMIDITY_PCT": 44.07,
+    "RAINFALL_MM": 33.16,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-05-23",
+    "TEMPERATURE_C": 35.06,
+    "HUMIDITY_PCT": 71.16,
+    "RAINFALL_MM": 35.92,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-02-08",
+    "TEMPERATURE_C": 19.09,
+    "HUMIDITY_PCT": 45.07,
+    "RAINFALL_MM": 21.16,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-04-22",
+    "TEMPERATURE_C": 20.32,
+    "HUMIDITY_PCT": 84.23,
+    "RAINFALL_MM": 22.27,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-05-24",
+    "TEMPERATURE_C": 27.70,
+    "HUMIDITY_PCT": 62.11,
+    "RAINFALL_MM": 38.06,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-31",
+    "TEMPERATURE_C": 19.87,
+    "HUMIDITY_PCT": 82.75,
+    "RAINFALL_MM": 8.13,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-03-11",
+    "TEMPERATURE_C": 29.26,
+    "HUMIDITY_PCT": 71.47,
+    "RAINFALL_MM": 9.56,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-05-27",
+    "TEMPERATURE_C": 21.61,
+    "HUMIDITY_PCT": 85.62,
+    "RAINFALL_MM": 11.08,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-26",
+    "TEMPERATURE_C": 18.52,
+    "HUMIDITY_PCT": 72.47,
+    "RAINFALL_MM": 30.63,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-01",
+    "TEMPERATURE_C": 36.58,
+    "HUMIDITY_PCT": 40.83,
+    "RAINFALL_MM": 14.56,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-04-28",
+    "TEMPERATURE_C": 34.61,
+    "HUMIDITY_PCT": 71.27,
+    "RAINFALL_MM": 20.43,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-06-18",
+    "TEMPERATURE_C": 18.12,
+    "HUMIDITY_PCT": 88.34,
+    "RAINFALL_MM": 29.53,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-05-26",
+    "TEMPERATURE_C": 20.59,
+    "HUMIDITY_PCT": 82.48,
+    "RAINFALL_MM": 36.07,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-01-15",
+    "TEMPERATURE_C": 32.88,
+    "HUMIDITY_PCT": 65.09,
+    "RAINFALL_MM": 27.10,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-03-07",
+    "TEMPERATURE_C": 21.56,
+    "HUMIDITY_PCT": 88.08,
+    "RAINFALL_MM": 38.95,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-02-23",
+    "TEMPERATURE_C": 21.26,
+    "HUMIDITY_PCT": 77.87,
+    "RAINFALL_MM": 12.82,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-18",
+    "TEMPERATURE_C": 27.82,
+    "HUMIDITY_PCT": 58.78,
+    "RAINFALL_MM": 36.29,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-02-03",
+    "TEMPERATURE_C": 25.18,
+    "HUMIDITY_PCT": 40.29,
+    "RAINFALL_MM": 16.54,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-04-25",
+    "TEMPERATURE_C": 35.71,
+    "HUMIDITY_PCT": 61.20,
+    "RAINFALL_MM": 25.34,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-04-19",
+    "TEMPERATURE_C": 34.22,
+    "HUMIDITY_PCT": 68.76,
+    "RAINFALL_MM": 19.53,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-01-11",
+    "TEMPERATURE_C": 28.27,
+    "HUMIDITY_PCT": 88.53,
+    "RAINFALL_MM": 30.44,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-05-15",
+    "TEMPERATURE_C": 30.59,
+    "HUMIDITY_PCT": 63.86,
+    "RAINFALL_MM": 13.08,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-05-03",
+    "TEMPERATURE_C": 24.01,
+    "HUMIDITY_PCT": 89.13,
+    "RAINFALL_MM": 30.79,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-05-14",
+    "TEMPERATURE_C": 26.55,
+    "HUMIDITY_PCT": 66.27,
+    "RAINFALL_MM": 24.79,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-01-28",
+    "TEMPERATURE_C": 28.21,
+    "HUMIDITY_PCT": 57.72,
+    "RAINFALL_MM": 20.91,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-03-07",
+    "TEMPERATURE_C": 29.71,
+    "HUMIDITY_PCT": 77.28,
+    "RAINFALL_MM": 0.73,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-02-16",
+    "TEMPERATURE_C": 34.86,
+    "HUMIDITY_PCT": 37.49,
+    "RAINFALL_MM": 18.73,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-05-31",
+    "TEMPERATURE_C": 32.48,
+    "HUMIDITY_PCT": 76.65,
+    "RAINFALL_MM": 20.25,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-02-17",
+    "TEMPERATURE_C": 22.22,
+    "HUMIDITY_PCT": 39.30,
+    "RAINFALL_MM": 44.20,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-04-22",
+    "TEMPERATURE_C": 28.69,
+    "HUMIDITY_PCT": 35.32,
+    "RAINFALL_MM": 5.25,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-04-28",
+    "TEMPERATURE_C": 31.84,
+    "HUMIDITY_PCT": 82.78,
+    "RAINFALL_MM": 43.46,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-08",
+    "TEMPERATURE_C": 34.26,
+    "HUMIDITY_PCT": 68.92,
+    "RAINFALL_MM": 31.08,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-01-23",
+    "TEMPERATURE_C": 20.50,
+    "HUMIDITY_PCT": 35.76,
+    "RAINFALL_MM": 5.04,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-01-07",
+    "TEMPERATURE_C": 22.18,
+    "HUMIDITY_PCT": 70.67,
+    "RAINFALL_MM": 29.24,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-02-18",
+    "TEMPERATURE_C": 19.72,
+    "HUMIDITY_PCT": 77.33,
+    "RAINFALL_MM": 6.67,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-01-30",
+    "TEMPERATURE_C": 21.32,
+    "HUMIDITY_PCT": 43.38,
+    "RAINFALL_MM": 31.62,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-01-06",
+    "TEMPERATURE_C": 35.20,
+    "HUMIDITY_PCT": 67.19,
+    "RAINFALL_MM": 9.06,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-27",
+    "TEMPERATURE_C": 18.16,
+    "HUMIDITY_PCT": 69.67,
+    "RAINFALL_MM": 32.09,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-05-29",
+    "TEMPERATURE_C": 29.92,
+    "HUMIDITY_PCT": 65.49,
+    "RAINFALL_MM": 13.08,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-05-05",
+    "TEMPERATURE_C": 28.27,
+    "HUMIDITY_PCT": 74.85,
+    "RAINFALL_MM": 42.09,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-01-16",
+    "TEMPERATURE_C": 28.57,
+    "HUMIDITY_PCT": 58.21,
+    "RAINFALL_MM": 14.21,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-15",
+    "TEMPERATURE_C": 26.34,
+    "HUMIDITY_PCT": 61.03,
+    "RAINFALL_MM": 22.27,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-06-28",
+    "TEMPERATURE_C": 26.72,
+    "HUMIDITY_PCT": 43.87,
+    "RAINFALL_MM": 32.68,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-04-23",
+    "TEMPERATURE_C": 22.64,
+    "HUMIDITY_PCT": 47.08,
+    "RAINFALL_MM": 40.91,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-06-18",
+    "TEMPERATURE_C": 27.37,
+    "HUMIDITY_PCT": 83.57,
+    "RAINFALL_MM": 32.53,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-06-22",
+    "TEMPERATURE_C": 31.05,
+    "HUMIDITY_PCT": 54.81,
+    "RAINFALL_MM": 21.25,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT05",
+    "CITY": "Nashik",
+    "WEATHER_DATE": "2026-02-23",
+    "TEMPERATURE_C": 23.65,
+    "HUMIDITY_PCT": 76.21,
+    "RAINFALL_MM": 30.02,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-02-21",
+    "TEMPERATURE_C": 21.13,
+    "HUMIDITY_PCT": 62.07,
+    "RAINFALL_MM": 35.71,
+    "WEATHER_STATUS": "HEATWAVE"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-03-02",
+    "TEMPERATURE_C": 22.19,
+    "HUMIDITY_PCT": 37.59,
+    "RAINFALL_MM": 0.82,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT03",
+    "CITY": "Gurugram",
+    "WEATHER_DATE": "2026-06-23",
+    "TEMPERATURE_C": 21.17,
+    "HUMIDITY_PCT": 80.54,
+    "RAINFALL_MM": 40.25,
+    "WEATHER_STATUS": "CLEAR"
+  },
+  {
+    "PLANT_CODE": "PLT01",
+    "CITY": "Pune",
+    "WEATHER_DATE": "2026-03-28",
+    "TEMPERATURE_C": 26.61,
+    "HUMIDITY_PCT": 68.97,
+    "RAINFALL_MM": 5.43,
+    "WEATHER_STATUS": "CLOUDY"
+  },
+  {
+    "PLANT_CODE": "PLT04",
+    "CITY": "Sanand",
+    "WEATHER_DATE": "2026-03-08",
+    "TEMPERATURE_C": 37.87,
+    "HUMIDITY_PCT": 78.17,
+    "RAINFALL_MM": 34.62,
+    "WEATHER_STATUS": "RAIN"
+  },
+  {
+    "PLANT_CODE": "PLT02",
+    "CITY": "Chennai",
+    "WEATHER_DATE": "2026-06-26",
+    "TEMPERATURE_C": 35.47,
+    "HUMIDITY_PCT": 68.24,
+    "RAINFALL_MM": 4.69,
+    "WEATHER_STATUS": "CLEAR"
+  }
+]
